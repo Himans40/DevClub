@@ -6,7 +6,7 @@
   <title>Marvel Movies</title>
   <style>
     body {
-      background-image: url('BG.png');
+      background: rgb(208, 205, 205);
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -14,13 +14,26 @@
       padding: 0;
     }
   .titlename {
-    background-color: rgb(10, 236, 206);
-    font-weight: bolder;
-    font-size: 70px;
-    margin-top: 0px;
+  margin-top: 0px;
+  font-family: "Boldonse", system-ui;
+  font-weight: bolder;
+  font-size: 80px;
+  color: #fff;
+  text-align: center;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@-webkit-keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #6400e6, 0 0 40px #4900e6, 0 0 50px #3600e6, 0 0 60px #e60073, 0 0 70px #e60073;
   }
+  
+  to {
+    text-shadow: 0 0 20px #fff, 0 0 30px #ff4d4d, 0 0 40px #ff4d50, 0 0 50px #ff4d56, 0 0 60px #ff4d6e, 0 0 70px #e14dff, 0 0 80px #d54dff;
+  }
+}
   #grad1 {
-    background-image: linear-gradient(to bottom,#93A5CF, #E4EfE9);
+    background-image: linear-gradient(to bottom, rgb(34, 32, 32), #272728);
   }
   #grad2{
     background-image: linear-gradient(to bottom,red, #E4EfE9);
@@ -57,6 +70,25 @@ img {
   flex-wrap: nowrap;
   justify-content: flex-start;
   padding: 40px;
+  gap: 10px;
+  
+}
+button {
+  display:inline-block;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: green;
+  color: white;
+  font-weight: bold;
+  border-style: solid;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+  border: none;
+}
+button:hover {
+  background-color: red;
+  color: white;
+  transform: scale(1.05);
 }
 </style>
 </head>
@@ -66,15 +98,15 @@ img {
   <div class="container1">
   <div>
     <img src="./image.png">
-      <a href="https://moviesanywhere.com/movie/iron-man">Iron Man</a>
+    <a href="https://ww7.123moviesfree.net/movie/iron-man-1710/"> <button>Watch Iron Man</button></a>
   </div>
   <div>
     <img src="./image2.png">
-      <a href="https://moviesanywhere.com/movie/iron-man-2">Iron Man 2</a>
+      <a href="https://ww7.123moviesfree.net/movie/iron-man-2-1711/"><button>Watch Iron Man 2</button> </a>
   </div>
   <div>
     <img src="./image4.png">
-      <a href="https://moviesanywhere.com/movie/iron-man-3">Iron Man 3</a>
+      <a href="https://ww7.123moviesfree.net/movie/iron-man-3-1712/"><button>Watch Iron Man 3</button></a>
   </div>
   </div>
 
@@ -83,11 +115,11 @@ img {
   <div class="container2">
     <div>
       <img src="CA1.png">
-      <a href="https://moviesanywhere.com/movie/captain-america-the-first-avenger">Download Captain America:The First Avenger</a>
+      <a href="https://ww7.123moviesfree.net/movie/captain-america-the-first-avenger-3352/"><button>Watch Captain America:The First Avenger</button></a>
     </div>
     <div>
       <img src="CA2.png">
-      <a href="https://moviesanywhere.com/movie/captain-america-the-winter-soldier">Download Captain America:The Winter Soldier</a>
+      <a href="https://ww7.123moviesfree.net/movie/captain-america-the-winter-soldier-1632/"><button>Watch Captain America:The Winter Soldier</button></a>
     </div>
   </div>
 
@@ -96,15 +128,15 @@ img {
   <div class="container3">
     <div>
       <img src="TH1.png">
-      <a href="https://moviesanywhere.com/movie/thor-the-dark-world"> Thor:The Dark World</a>
+      <a href="https://ww7.123moviesfree.net/movie/thor-3351/"> <button class="BT">Watch Thor</button></a>
     </div>
     <div>
       <img src="TH2.png">
-      <a href="https://moviesanywhere.com/movie/thor-ragnarok"> Thor:Ragnarok</a>
+      <a href="https://ww7.123moviesfree.net/movie/thor-ragnarok-22466/"><button>Watch Thor:Ragnarok</button></a>
     </div>
     <div>
       <img src="Th3.png">
-      <a href="https://moviesanywhere.com/movie/thor-love-and-thunder-2022"> Thor:Love and Thunder</a>
+      <a href="https://ww7.123moviesfree.net/movie/thor-love-and-thunder-1630853697/"><button>Watch Thor:Love and Thunder</button> </a>
     </div>
   </div>
 
@@ -113,53 +145,53 @@ img {
   <div class="container4">
     <div>
       <img src="AM1.png">
-      <a href="https://moviesanywhere.com/movie/ant-man">Download Ant-Man</a>
+      <a href="https://ww7.123moviesfree.net/movie/ant-man-4408/"><button>Watch Ant-Man</button></a>
     </div>
     <div>
       <img src="AM2.png">
-      <a href="https://moviesanywhere.com/movie/antman-and-the-wasp-2018">Download Ant-Man and the Wasp</a>
+      <a href="https://ww7.123moviesfree.net/movie/ant-man-and-the-wasp-25534/"><button>Watch Ant-Man and the Wasp</button></a>
     </div>
     <div>
       <img src="AM3.png">
-      <a href="https://moviesanywhere.com/movie/ant-man-and-the-wasp-quantumania">Download Ant-Man and the Wasp: Quantumania</a>
+      <a href="https://ww7.123moviesfree.net/movie/ant-man-and-the-wasp-quantumania-1630854867/"><button>Watch Ant-Man and the Wasp: Quantumania</button></a>
     </div>
   </div>
 <h2 class="mcs5" id="grad6">SPIDE-MAN</h2>
 <div class="container5">
   <div>
     <img src="SM1.png">
-    <a href="https://moviesanywhere.com/movie/spider-man-homecoming">Download Spider-Man:Homecoming</a>
+    <a href="https://ww7.123moviesfree.net/movie/spider-man-homecoming-21248/"><button>Watch Spider-Man:Homecoming</button></a>
   </div>
   <div>
     <img src="SM2.png">
-    <a href="https://moviesanywhere.com/movie/spiderman-far-from-home-2019">Download Spider-Man:Far From Home</a>
+    <a href="https://ww7.123moviesfree.net/movie/spider-man-far-from-home-28904/"><button>Watch Spider-Man:Far From Home</button></a>
   </div>
   <div>
     <img src="SM3.png">
-    <a href="https://moviesanywhere.com/movie/spider-man-no-way-home-2021">Download Spider-Man:No Way Home</a>
+    <a href="https://moviesanywhere.com/movie/spider-man-no-way-home-2021"><button>Watch Spider-Man:No Way Home</button></a>
   </div>
 </div>
 <h2 class="allmcs" id="grad7">Marvel-Universe</h2>
 <div class="container6">
   <div>
     <img src="AV1.png">
-    <a href="https://moviesanywhere.com/movie/marvels-the-avengers">Download The Avengers</a>
+    <a href="https://ww7.123moviesfree.net/movie/the-avengers-1717/"><button>Watch The Avengers</button></a>
   </div>
   <div>
     <img src="AV2.png">
-    <a href="https://moviesanywhere.com/movie/avengers-age-of-ultron">Download Avengers:Age of Ultron</a>
+    <a href="https://ww7.123moviesfree.net/movie/avengers-age-of-ultron-4632/"><button>Watch Avengers:Age of Ultron</button></a>
   </div>
   <div>
     <img src="AV3.png">
-    <a href="https://moviesanywhere.com/movie/captain-america-civil-war"> Avengers:Civil war</a>
+    <a href="https://ww7.123moviesfree.net/movie/captain-america-civil-war-latino-audio-11797/"><button>Avengers:Civil war</button></a>
   </div>
   <div>
     <img src="AV4.png">
-    <a href="https://moviesanywhere.com/movie/avengers-infinity-war">Avengers:Infinty war</a>
+    <a href="https://ww7.123moviesfree.net/movie/avengers-infinity-war-24689/"><button>Avengers:Infinty war</button></a>
   </div>
   <div>
     <img src="AV5.png">
-    <a href="https://moviesanywhere.com/movie/marvel-studios-avengers-endgame">Avengers:Endganme</a>
+    <a href="https://ww7.123moviesfree.net/movie/avengers-endgame-28501/"><button>Avengers:Endganme</button></a>
   </div>
 </div>
 
